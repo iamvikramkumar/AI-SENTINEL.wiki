@@ -3,7 +3,7 @@
 
 
 <div>
-<a href="https://github.com/iamvikramkumar/AI-Sentinel-Enhancing-Video-Surveillance-with-Intelligent-Monitoring/wiki">
+<a href="https://github.com/iamvikramkumar/AI-SENTINEL">
 
 <img width="48" height="48" src="https://img.icons8.com/color/48/koo.png" alt="koo"/>
 <img width="48" height="48" src="https://img.icons8.com/color/48/twitter.png" alt="twitter"/>
