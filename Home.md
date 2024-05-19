@@ -9,7 +9,7 @@ Welcome to the Object Detection System Wiki! This page provides detailed documen
 2. [Installation](#installation)
 3. [Usage](#usage)
 4. [Data Collection](#data-collection)
-5. [Model Training](https://github.com/iamvikramkumar/AI-Sentinel-Enhancing-Video-Surveillance-with-Intelligent-Monitoring/wiki/Model-Training)
+5. [Model Training](https://github.com/iamvikramkumar/AI-SENTINEL/wiki/Model-Training)
 6. [Integration](#integration)
 7. [Testing](#testing)
 8. [Optimization](#optimization)
